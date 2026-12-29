@@ -1,0 +1,16 @@
+[
+  { "date": "2026-12-07", "name": "Linh", "dish": "Cơm gà xối mỡ", "price": 35000 },
+  { "date": "2026-12-07", "name": "Nam", "dish": "Cơm sườn", "price": 40000 },
+  { "date": "2026-12-07", "name": "Bình", "dish": "Bún chả", "price": 35000 },
+  { "date": "2026-12-07", "name": "Hà", "dish": "Cơm chay", "price": 30000 },
+  { "date": "2026-12-08", "name": "Nam", "dish": "Phở bò", "price": 45000 },
+  { "date": "2026-12-08", "name": "Hà", "dish": "Cơm chay", "price": 30000 },
+  { "date": "2026-12-08", "name": "Nam", "dish": "Trà đá", "price": 5000 },
+  { "date": "2026-12-09", "name": "Linh", "dish": "Cơm gà xối mỡ", "price": 35000 },
+  { "date": "2026-12-09", "name": "Bình", "dish": "Cơm rang dưa bò", "price": 40000 },
+  { "date": "2026-12-10", "name": "Linh", "dish": "Cơm gà xối mỡ", "price": 35000 },
+  { "date": "2026-12-10", "name": "Nam", "dish": "Cơm sườn", "price": 40000 },
+  { "date": "2026-12-10", "name": "Bình", "dish": "Bún chả", "price": 35000 },
+  { "date": "2026-12-10", "name": "Hà", "dish": "Cơm chay", "price": 30000 },
+  { "date": "2026-12-10", "name": "bình ", "dish": "Trà chanh", "price": 10000 }
+]

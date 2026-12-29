@@ -1,0 +1,6 @@
+[
+  { "date": "2026-12-07", "ship": 20000, "payer": "Linh" },
+  { "date": "2026-12-08", "ship": 15000, "payer": "Linh" },
+  { "date": "2026-12-09", "ship": 0, "payer": "Bình", "note": "Quán miễn ship, Bình qua lấy" },
+  { "date": "2026-12-10", "ship": 25000, "payer": "Nam" }
+]
