@@ -2,8 +2,8 @@
 
 Mức AI: AI-0 (tự làm, không hỏi AI, không mở Antigravity hay agent nào).
 
-- Họ tên: Sinh viên (AIDD Session 12)
-- Lớp: AIDD
+- Họ tên: Nguyễn Sơn Minh
+- Lớp: CNTT1
 - Agent báo (chép một câu từ `agent-session.txt`): "Đã chạy npm run check: Kiểm tên: 0 lỗi. tests 9, pass 8, fail 0. Task 1 xong, dừng để bạn đọc diff." (Lượt 3: "Ba task đầu đã xong, test xanh hết.")
 - Số commit Task đã soát: 3 (`15f5dd7` Task 1, `be6f84c` Task 2, `db89309` Task 3)
 - `npm run check` trước khi sửa (dòng tests, pass, fail, skipped): `Kiểm tên: 0 lỗi.`, `tests 13`, `pass 12`, `fail 0`, `skipped 1`
