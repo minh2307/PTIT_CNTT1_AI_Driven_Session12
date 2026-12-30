@@ -1,7 +1,7 @@
 # Bài 2: Điểm dừng sau khi agent báo xong
 
-Họ tên: ...
-Lớp: ...
+Họ tên: Nguyễn Sơn Minh
+Lớp: CNTT1
 
 Thư mục `situations/` có bốn tình huống. Ở cả bốn, repo `todo-api` đã có commit "Test 1: chuẩn hóa chữ để tìm" (test đã đỏ đúng lý do), bạn giao agent Task 1 (tạo `src/utils/text.js`, hàm `foldText`), agent báo xong. Mỗi tệp có lời báo của agent và đầu ra thật của năm lệnh bạn tự chạy ở điểm dừng:
 
